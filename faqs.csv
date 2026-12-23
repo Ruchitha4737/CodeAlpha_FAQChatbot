@@ -1,0 +1,49 @@
+question,answer
+What is artificial intelligence?,AI is the field of building systems that do tasks which normally need human intelligence.
+What is machine learning?,Machine learning is a branch of AI where models learn patterns from data instead of following hand-written rules.
+What is deep learning?,Deep learning is machine learning that uses neural networks with many layers.
+What is natural language processing?,NLP is the area of AI that works with human language in text or speech.
+What is computer vision?,Computer vision lets computers understand images and video.
+What is a neural network?,A neural network is a model made of connected layers of units whose weights are learned from data.
+What is supervised learning?,Supervised learning trains a model on examples that have correct labels.
+What is unsupervised learning?,"Unsupervised learning finds structure in data without labels, for example by clustering."
+What is reinforcement learning?,Reinforcement learning trains an agent through rewards and penalties.
+What is overfitting?,Overfitting is when a model learns the training data too closely and performs poorly on new data.
+How can I prevent overfitting?,"Use more data, regularization, dropout, early stopping or a simpler model."
+What is a dataset?,"A dataset is a collection of examples used to train, validate or test a model."
+Which programming language is best for AI?,"Python is the most common choice because of libraries such as scikit-learn, TensorFlow and PyTorch."
+How do I start learning AI?,"Learn Python, basic statistics and linear algebra, then build small machine learning projects."
+What is ML?,Machine learning is a branch of AI where models learn patterns from data instead of following hand-written rules.
+How to avoid overfitting?,"Use more data, regularization, dropout, early stopping or a simpler model."
+What is a feature?,A feature is a measurable input used by a model to make a prediction.
+What is a label?,A label is the known answer or target value associated with a training example.
+What is an algorithm?,An algorithm is a step-by-step procedure for solving a problem or learning from data.
+What is a model?,A model is a learned system that takes inputs and produces predictions or decisions.
+What is training?,Training is the process of adjusting a model so it learns patterns from examples.
+What is a training dataset?,A training dataset contains examples used to learn a model's parameters.
+What is a test dataset?,A test dataset contains new examples used to measure how well a trained model generalizes.
+What is validation data?,Validation data is used during development to tune a model and compare training approaches.
+What is classification?,Classification predicts a category or class for an input.
+What is regression?,Regression predicts a continuous numeric value for an input.
+What is clustering?,Clustering groups similar examples together without using predefined labels.
+What is a linear model?,A linear model makes predictions using a weighted sum of input features.
+What is a decision tree?,A decision tree makes predictions by following a series of branching rules.
+What is k-nearest neighbors?,K-nearest neighbors predicts from the labels or values of the closest examples in the training data.
+What is the difference between AI and machine learning?,AI is the broader field of creating intelligent systems; machine learning is a method that lets systems learn patterns from data.
+What is generative AI?,Generative AI creates new text, images, audio, code or other content based on learned patterns.
+What is a large language model?,A large language model is a generative AI model trained on large amounts of text to understand and produce language.
+What is a prompt?,A prompt is the instruction or input text given to an AI system to guide its response.
+What is bias in AI?,Bias is a systematic error or unfair result that can come from data, assumptions or system design.
+What is hallucination in AI?,An AI hallucination is an answer that sounds plausible but is inaccurate or unsupported by evidence.
+What is data preprocessing?,Data preprocessing cleans and transforms raw data so it is suitable for training a model.
+What is normalization?,Normalization rescales values into a consistent range such as zero to one.
+What is tokenization?,Tokenization splits text into smaller units such as words or subwords for processing.
+What is an epoch?,An epoch is one complete pass through the full training dataset during model training.
+What is a loss function?,A loss function measures how far a model's predictions are from the correct values.
+What is gradient descent?,Gradient descent is an optimization method that adjusts model parameters to reduce loss.
+What is accuracy?,Accuracy is the proportion of predictions that are correct.
+What is precision?,Precision measures how many predicted positive cases are actually positive.
+What is recall?,Recall measures how many actual positive cases a model correctly finds.
+What is a train-test split?,A train-test split divides data into separate parts for training and evaluating a model.
+What is cross-validation?,Cross-validation evaluates a model by repeatedly training and testing on different parts of the dataset.
+What is a chatbot?,A chatbot is a program that interacts with users through text or speech.
